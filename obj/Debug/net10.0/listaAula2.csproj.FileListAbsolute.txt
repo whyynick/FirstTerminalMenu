@@ -1,0 +1,14 @@
+C:\Users\Unigran\Desktop\pastona\POO\listaAula2\bin\Debug\net10.0\listaAula2.exe
+C:\Users\Unigran\Desktop\pastona\POO\listaAula2\bin\Debug\net10.0\listaAula2.deps.json
+C:\Users\Unigran\Desktop\pastona\POO\listaAula2\bin\Debug\net10.0\listaAula2.runtimeconfig.json
+C:\Users\Unigran\Desktop\pastona\POO\listaAula2\bin\Debug\net10.0\listaAula2.dll
+C:\Users\Unigran\Desktop\pastona\POO\listaAula2\bin\Debug\net10.0\listaAula2.pdb
+C:\Users\Unigran\Desktop\pastona\POO\listaAula2\obj\Debug\net10.0\listaAula2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Unigran\Desktop\pastona\POO\listaAula2\obj\Debug\net10.0\listaAula2.AssemblyInfoInputs.cache
+C:\Users\Unigran\Desktop\pastona\POO\listaAula2\obj\Debug\net10.0\listaAula2.AssemblyInfo.cs
+C:\Users\Unigran\Desktop\pastona\POO\listaAula2\obj\Debug\net10.0\listaAula2.csproj.CoreCompileInputs.cache
+C:\Users\Unigran\Desktop\pastona\POO\listaAula2\obj\Debug\net10.0\listaAula2.dll
+C:\Users\Unigran\Desktop\pastona\POO\listaAula2\obj\Debug\net10.0\refint\listaAula2.dll
+C:\Users\Unigran\Desktop\pastona\POO\listaAula2\obj\Debug\net10.0\listaAula2.pdb
+C:\Users\Unigran\Desktop\pastona\POO\listaAula2\obj\Debug\net10.0\listaAula2.genruntimeconfig.cache
+C:\Users\Unigran\Desktop\pastona\POO\listaAula2\obj\Debug\net10.0\ref\listaAula2.dll
